@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de-CH">
+<meta charset="utf-8">
+<title>Schreibcheck</title>
+<style>
+  body { margin:0; padding:18px; width:288px; background:#19232e; color:#f5f9fd; font:14px/1.5 system-ui }
+  h1 { margin:0; font-size:17px } h1 span { color:#83e6cf; font-size:12px; float:right; padding-top:4px }
+  p { color:#c3ced9; margin:12px 0 } b { overflow-wrap:anywhere }
+  button { border:0; border-radius:9px; font:600 14px system-ui; color:#102b28; background:#82e4d0; padding:11px; width:100%; cursor:pointer }
+  button[aria-pressed=true] { background:#354556; color:white }
+  small { display:block; margin-top:12px; color:#b9c7d3 }
+</style>
+<h1>Schreibcheck <span>DE-CH</span></h1>
+<p id="site"></p>
+<b id="status" role="status"></b>
+<p id="info">Nach 1,2 Sekunden Tipp-Pause geht der Text des aktiven Felds zur Prüfung an Qwen auf diesem Mac.</p>
+<button hidden></button>
+<small>Du entscheidest, welche Änderungen du übernimmst.</small>
+<script type="module" src="popup.js"></script>
+</html>

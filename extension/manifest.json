@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Schreibcheck",
+  "description": "Prüft nach einer Tipp-Pause auf freigegebenen Websites lokal mit Qwen. Schweizer Rechtschreibung.",
+  "version": "1.0.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.mjs",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Schreibcheck für diese Website",
+    "default_popup": "popup.html"
+  },
+  "optional_host_permissions": [
+    "https://*/*"
+  ]
+}
